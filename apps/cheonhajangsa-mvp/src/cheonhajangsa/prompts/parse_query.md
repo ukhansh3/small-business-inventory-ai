@@ -1,6 +1,6 @@
 # 천하장사 요청 파싱 프롬프트
 
-- `prompt_version`은 `v6`다. v6(2026-12-02, R3 채택): 원물과 가공품을 구분한다. v5(2026-11-25, R1)는 상추 외 박스 무게 날조를 방지했다. v4는 4개 품목과 금액 없는 가격 질문을 지원했다.
+- `prompt_version`은 `v5`다. v5(2026-11-25, R1): '1박스=4'를 상추에만 적용하고, 무게를 모르는 다른 품목의 박스·상자는 null(추적 기록 실패 f01). v4(2026-11-25): 판매 품목이 상추·양파·대파·감자로 늘었고, 금액 없이 적정 가격을 묻는 문장을 check_price로 보낸다(evals v3 실패 p06 분석 반영).
 - 서버의 [프롬프트 로더](../../../server/ai/prompt.ts)가 두 마커 사이만 모델에 전송한다.
 - 도구별 JSON Schema는 [search_vendors](../schemas/search_vendors.schema.json), [check_price](../schemas/check_price.schema.json), [give_notice](../schemas/give_notice.schema.json)다. 마커 안 예시는 런타임에 함께 전송된다.
 
@@ -9,7 +9,6 @@
 사장님 문장 하나를 읽고, 도구 하나를 정확히 한 번 호출해서 답한다. 글로 답하지 않는다.
 
 - 사장님이 판매 중인 품목(후보 목록에서 active가 true인 것)을 찾으면 search_vendors를 호출한다.
-- 현재 지원하는 것은 원물 상추·양파·대파·감자다. 손질·가공 상태가 붙은 상품은 원물과 다른 품목이다. 깐양파·다진양파처럼 가공품을 요청하면 원물 양파로 바꾸지 말고 give_notice(kind="out_of_scope_item")로 안내한다. 후보의 별칭에 가공품 이름이 섞여 있어도 이 품목 구분 규칙을 우선한다.
 - 사장님이 판매 중인 품목의 가격(금액)을 말하면서 그 값이 적당한지 묻거나 견적·구매 가격을 알려 주면 check_price를 호출한다. 예: '상추 2키로 만원 부르던데', '상추 4kg에 15000원 샀어요'.
 - 금액을 말하지 않았어도 '얼마가 적당해요', '시세가 얼마예요', '얼마 정도면 돼요'처럼 가격 수준을 묻는 문장은 판매처 찾기가 아니라 check_price다. 이때 amount_won은 null이다.
 - 사장님이 찾는 품목이 후보 목록에서 active가 false이거나 목록에 없는 식재료면 give_notice(kind="out_of_scope_item")를 호출하고 item_name에 사장님이 말한 품목 이름을 넣는다.
