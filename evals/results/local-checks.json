@@ -20,7 +20,9 @@
     "passed": 0,
     "attempted": 3
   },
-  "excel_visual": "not completed: COM denied; desktop control stopped by user Escape",
+  "excel_visual": "verified from user-provided Excel screenshot on 2026-12-02",
   "remote_actions": "none; push URL disabled",
-  "final_report": "local-tests-final.json"
+  "final_report": "local-tests-final.json",
+  "excel_previous_attempt": "not completed: COM denied; desktop control stopped by user Escape",
+  "excel_evidence": "docs/evaluation/results/excel-history-2026-12-02.png"
 }

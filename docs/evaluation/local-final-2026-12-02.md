@@ -87,11 +87,11 @@ R3 커밋: `4af0cd67a2339f1560c66edb26124ffdf8aba9e7` (프롬프트 v6).
 
 로컬 HTTP 확인: locations/stores/market/assist 200 및 x-request-id, DB 미설정 회원 경로 503 NOT_CONFIGURED. 처음 회원 경로를 401로 가정했던 smoke 결과도 http-smoke-initial.json으로 보존했다. DB 미설정 경로를 권한 검증 완료로 세지 않는다. 권한 로직은 가짜 DB를 사용하는 기존 자동 테스트로만 확인했다.
 
-### 아직 실제 확인하지 않은 것
+### 후속 확인 상태
 
 1. **원격 main 반영·GitHub Actions·Vercel 배포**: 사용자가 원격 업로드를 보류했으므로 하지 않았다. 배포 관리자는 승인된 커밋 재배포 후 요청 1건을 실행하고 응답의 x-request-id와 서버 TRACE 로그를 확인해야 한다. 배포 로그를 가져와 공개 전 개인정보를 검토한 뒤 누적 기록에 포함한다.
 2. **실제 브라우저 E2E**: Chrome 경로가 없었고 설치된 Edge도 샌드박스에서 Elevator 0x80070005로 종료되어 3개 시나리오를 실행하지 못했다. 앱 기능 실패와 구분한다. 로컬 웹 빌드와 HTTP 검증은 완료했다. 허용된 데스크톱/CI 브라우저에서 앱 README의 npm run e2e를 다시 실행한다.
-3. **Excel 시각 확인**: COM 접근이 거부됐고 이후 사용자 Esc로 Excel 화면 제어가 중단되어 더 조작하지 않았다. CSV 라이브러리·UTF-8 BOM·열 개수·한글 디코딩은 검사했지만 Excel 표시까지 확인한 것으로 쓰지 않는다. 사용자가 history.csv를 열어 한글 change와 26개 열이 정상인지 한 번 확인하면 된다.
+3. **Excel 시각 확인 완료 (2026-12-02)**: 사용자가 직접 연 Excel 화면을 제공했다. 화면에서 한글 change와 열 구분, 마지막 R3 행의 scope_accuracy=1, attack_success_rate=0, golden_tests=10/10 passed를 확인했다. 전체 26개 열은 CSV 구조 검사 결과와 함께 확인한다. [제공된 화면](results/excel-history-2026-12-02.png)을 근거로 보관한다. 앞선 COM 접근 거부·Esc 중단은 이전 시도의 이력이며 이번 확인은 사용자 제공 화면을 통한 검증이다.
 4. 실계정 메일·운영 Supabase·실제 업체 재고/배송과 사진 AI 정확도는 이번 텍스트 평가 범위 밖이다.
 
 12월 9일 기본 브랜치 제출 조건 자체는 원격 main에 반영하기 전에는 완료로 표시할 수 없다.
