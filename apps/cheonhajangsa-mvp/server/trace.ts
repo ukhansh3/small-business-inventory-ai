@@ -123,7 +123,10 @@ export type TraceLine = {
 };
 
 export function writeTrace(line: TraceLine): void {
-  const text = JSON.stringify(safeTraceValue(line));
+  const safe = safeTraceValue(line) as Record<string, unknown>;
+  // 서버가 생성한 Git 해시의 숫자 구간을 전화번호로 오인하지 않는다.
+  if (/^(?:[a-f0-9]{7}|[a-f0-9]{40}|unknown)$/.test(line.commit)) safe.commit = line.commit;
+  const text = JSON.stringify(safe);
   try {
     if (process.env.VERCEL) {
       console.log("TRACE " + text);

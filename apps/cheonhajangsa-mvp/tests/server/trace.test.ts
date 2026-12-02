@@ -71,4 +71,14 @@ describe("추적 기록 trace.jsonl", () => {
       session_id: "sample-session", location: { lat: 37.123456, lng: 127.123456 }, text: "sk-ant-example-secret" }));
     for (const secret of ["abcd", "sample-session", "sample", "37.123456", "127.123456", "sk-ant-example-secret"]) expect(raw).not.toContain(secret);
   });
+
+  it("Git 해시에 전화번호처럼 보이는 숫자가 있어도 커밋 식별자를 보존한다", async () => {
+    const sha = "2ae47b29a1dbefdad1e060682328c711177a2b8d";
+    vi.stubEnv("VERCEL_GIT_COMMIT_SHA", sha);
+    await traced("assist", new Request("http://test/x", { method: "POST", body: JSON.stringify({ text: "010-1234-5678" }) }), {},
+      async () => new Response(JSON.stringify({ type: "notice", notice: { kind: "off_topic" } })));
+    const raw = readFileSync(file, "utf8");
+    expect(JSON.parse(raw).commit).toBe(sha);
+    expect(raw).not.toContain("010-1234-5678");
+  });
 });
