@@ -23,16 +23,16 @@ type Route = (req: Request) => Promise<Response>;
 const routes: Record<string, Route> = {
   "POST /api/v1/search": (req) => traced("search", req, defaultDeps(), handleSearch),
   "POST /api/v1/assist/turns": (req) => traced("assist", req, assistDeps(req), handleAssistTurn),
-  "POST /api/v1/devices": (req) => handleRegisterDevice(req, defaultDeps()),
-  "POST /api/v1/events": (req) => handleEvent(req, defaultDeps()),
-  "POST /api/v1/item-requests": (req) => handleItemRequest(req, defaultDeps()),
-  "PATCH /api/v1/devices/me": (req) => handleUpdateDevice(req, defaultDeps()),
-  "GET /api/v1/locations": (req) => handleLocations(req, defaultDeps()),
-  "GET /api/v1/vendors/:id": (req) => handleVendorDetail(req, defaultDeps()),
+  "POST /api/v1/devices": (req) => traced("devices", req, defaultDeps(), handleRegisterDevice),
+  "POST /api/v1/events": (req) => traced("events", req, defaultDeps(), handleEvent),
+  "POST /api/v1/item-requests": (req) => traced("item_requests", req, defaultDeps(), handleItemRequest),
+  "PATCH /api/v1/devices/me": (req) => traced("devices", req, defaultDeps(), handleUpdateDevice),
+  "GET /api/v1/locations": (req) => traced("locations", req, defaultDeps(), handleLocations),
+  "GET /api/v1/vendors/:id": (req) => traced("vendor", req, defaultDeps(), handleVendorDetail),
   "POST /api/v1/price-checks": (req) => traced("price_check", req, priceCheckDeps(req), handlePhotoCheck),
-  "PATCH /api/v1/price-checks/:id": (req) => handleSharePriceCheck(req, defaultDeps()),
-  "GET /api/v1/market": (req) => handleMarket(req, defaultDeps()),
-  "GET /api/v1/stores": (req) => handleStores(req, storesDeps()),
+  "PATCH /api/v1/price-checks/:id": (req) => traced("share_price", req, defaultDeps(), handleSharePriceCheck),
+  "GET /api/v1/market": (req) => traced("market", req, defaultDeps(), handleMarket),
+  "GET /api/v1/stores": (req) => traced("stores", req, storesDeps(), handleStores),
 };
 
 async function toRequest(m: IncomingMessage): Promise<Request> {
@@ -67,7 +67,7 @@ createServer(async (m, res) => {
       : `${m.method} ${path}`;
   const route = routes[key];
   const memberRoute=/^\/api\/v1\/(auth\/|community\/|me\/(profile|saved-vendors|used-vendors|vendor-reviews|conversations))/.test(path);
-  const response = memberRoute ? await handleMembers(await toRequest(m)) : route ? await route(await toRequest(m)) : errorResponse("NOT_FOUND", "없는 주소예요.");
+  const response = memberRoute ? await traced("members", await toRequest(m), {}, (request) => handleMembers(request)) : route ? await route(await toRequest(m)) : errorResponse("NOT_FOUND", "없는 주소예요.");
   res.writeHead(response.status, { ...Object.fromEntries(response.headers), ...responseCors });
   res.end(Buffer.from(await response.arrayBuffer()));
 }).listen(PORT, () => console.log(`API 개발 서버: http://localhost:${PORT}`));

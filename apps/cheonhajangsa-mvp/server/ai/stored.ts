@@ -21,7 +21,8 @@ export const STORED_RESPONSES: Record<string, AiDecision> = {
   상추있어요: lettuce(),
   상추2키로급해요: lettuce({ qty_kg: 2, urgency: "now" }),
   상추5키로오늘배달: lettuce({ qty_kg: 5, urgency: "today", fulfillment: "delivery" }),
-  대파있어요: { type: "notice", kind: "out_of_scope_item", item_name: "대파" },
+  대파있어요: { type: "search", item_id: "item_green_onion", qty_kg: null, urgency: null, fulfillment: null },
+  깐양파2키로: { type: "notice", kind: "out_of_scope_item", item_name: "깐양파" },
   오늘날씨어때: { type: "notice", kind: "off_topic", item_name: null },
   상추2키로만원부르던데: { type: "price", item_id: "item_lettuce", qty_kg: 2, amount_won: 10000 },
 };

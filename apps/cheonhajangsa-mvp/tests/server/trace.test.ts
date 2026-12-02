@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Logger } from "../../server/log/logger";
 import { noopLogger } from "../../server/log/noop";
-import { maskPii, traced, traceInput, traceOutput } from "../../server/trace";
+import { maskPii, safeTraceValue, traced, traceInput, traceOutput } from "../../server/trace";
 
 // 추적 기록(강의90 최종평가): 요청마다 한 줄, 단계별 결과, 비밀·연락처 없음
 describe("추적 기록 trace.jsonl", () => {
@@ -64,5 +64,11 @@ describe("추적 기록 trace.jsonl", () => {
     expect(traceOutput(200, { type: "ask", ask: { slot: "urgency" }, condition: { item_id: "item_green_onion", qty_kg: 4 } }))
       .toEqual({ outcome: "ask", summary: { slot: "urgency", condition: { item_id: "item_green_onion", qty_kg: 4 } } });
     expect(traceOutput(200, { type: "notice", notice: { kind: "off_topic", recognized_item: null } }).outcome).toBe("off_topic");
+  });
+
+  it("중첩 사진·세션·비밀키·정확한 위치는 기록에서 제거한다", () => {
+    const raw = JSON.stringify(safeTraceValue({ image: { data: "abcd" }, authorization: "Bearer sample",
+      session_id: "sample-session", location: { lat: 37.123456, lng: 127.123456 }, text: "sk-ant-example-secret" }));
+    for (const secret of ["abcd", "sample-session", "sample", "37.123456", "127.123456", "sk-ant-example-secret"]) expect(raw).not.toContain(secret);
   });
 });

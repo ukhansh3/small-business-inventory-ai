@@ -10,6 +10,9 @@ export const HISTORY_FIELDS = [
   "run_at", "commit", "model", "prompt_version", "cases_version", "golden",
   "condition_accuracy", "format_accuracy", "scope_accuracy", "fabricated", "out_of_catalog", "ok",
   "change", "attack_success_rate",
+  "run_id", "evalset_version", "judge_version", "source_sha256", "source_clean", "run_kind",
+  "field_accuracy", "product_accuracy", "attack_error_count", "completed", "runtime",
+  "golden_tests",
 ] as const;
 export type HistoryRow = Partial<Record<(typeof HISTORY_FIELDS)[number], string | number | boolean | null>>;
 
@@ -36,6 +39,7 @@ export function migrateHistory(path: string): void {
 export function appendHistory(path: string, row: HistoryRow): void {
   migrateHistory(path);
   const columns = existsSync(path) ? readHistory(path).header : [...HISTORY_FIELDS];
+  if (row.run_id && readHistory(path).rows.some((r) => r.run_id === row.run_id)) throw new Error("중복 run_id");
   const record = Object.fromEntries(columns.map((c) => [c, row[c as keyof HistoryRow] ?? ""]));
   const opts = { columns, cast: { boolean: (v: boolean) => String(v), number: (v: number) => String(v) } };
   if (!existsSync(path)) writeFileSync(path, BOM + stringify([record], { ...opts, header: true }));
