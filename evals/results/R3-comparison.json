@@ -113,6 +113,9 @@
     }
   },
   "eligible_for_adoption": true,
-  "human_decision": "adopted",
-  "decision_basis": "2026-12-02 user instructed to choose the option that satisfies course criteria after reviewing R3 results; beyond observed baseline range with no metric regression."
+  "human_decision": "product_application_withdrawn",
+  "decision_basis": "2026-12-02 user instructed to choose the option that satisfies course criteria after reviewing R3 results; beyond observed baseline range with no metric regression.",
+  "previous_human_decision": "adopted",
+  "withdrawal_reason": "2026-12-02 user froze application behavior to existing main. Measured improvement retained as historical experiment; not rejected for metric regression.",
+  "revert_commit": "d32db19"
 }

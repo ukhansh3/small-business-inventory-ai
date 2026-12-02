@@ -8,7 +8,7 @@ import type { Vendor } from "./types";
 import { wonRange } from "./won-range";
 
 // AI 도우미 추천(ADR-013 팀 검토안, 2026-11-25). 앱이 한 곳을 고르고 이유를 말한다.
-// 제품 판단(가설): 상추·대파·양파·감자 구매에 문의할 후보를 고르며 재고를 보장하지 않는다. 구매 상황은 둘이다.
+// 제품 판단(가설): 상추·대파·양파·감자는 채소를 파는 곳이면 항상 있다. 구매 상황은 둘이다.
 //  - 급한 소량(urgent_small): 거래 단위보다 적은 양을 지금 바로 → 가장 가까운 동네 가게
 //  - 정해 두고 대량(bulk_delivery): 그 밖 → 배달 거래처(식자재 납품업체 먼저) + 적정 값 기준선
 //  - 직접 가서 대량(bulk_pickup): 사장님이 직접 가겠다고 한 대량 → 도매시장
@@ -133,11 +133,10 @@ export function recommend(i: RecommendInput): Recommendation | null {
     return {
       situation,
       label: "급할 때 가까운 곳",
-      headline: `${p.name}에 먼저 문의해 보세요`,
+      headline: `${p.name}에서 바로 사세요`,
       reasons: [
         `${isNearest ? "가장 가까운" : "가까운"} ${p.kind}예요 · ${p.distance_text}`,
-        retail ? `참고 소매 시세 · ${amountWord} 약 ${scale(retail.low, retail.high)}(업체 견적 아님)` : "실제 가격은 업체에 문의해 주세요",
-        "품목 재고와 영업 여부는 방문 전에 확인해 주세요",
+        retail ? `값은 마트·시장 수준이에요 · ${amountWord} 약 ${scale(retail.low, retail.high)}` : "값은 마트·시장 수준이에요",
       ],
       primary: p,
       others: picks.slice(1),
@@ -152,12 +151,11 @@ export function recommend(i: RecommendInput): Recommendation | null {
     return {
       situation,
       label: "많이 사러 직접 갈 때",
-      headline: "수원 농수산물도매시장에 문의해 보세요",
+      headline: "수원 농수산물도매시장으로 가세요",
       reasons: [
-        trader ? `참고 상회 시세이며 업체 견적은 아니에요 · ${amountWord} 약 ${scale(trader.low, trader.high)}(서울 가락 기준)` : "참고 상회 시세이며 업체 견적은 아니에요",
+        trader ? `도매시장 상회 값으로 살 수 있어요 · ${amountWord} 약 ${scale(trader.low, trader.high)}(서울 가락 기준)` : "도매시장 상회 값으로 살 수 있어요",
         retail && trader ? `마트·시장에서 사면 ${amountWord} 약 ${scale(retail.low, retail.high)}` : "",
-        `${p.distance_text}${marketLine ? ` · 등록 시간 기준: ${marketLine}` : ""}`,
-        "업체별 재고·영업 여부와 실제 가격은 방문 전에 확인해 주세요",
+        `${p.distance_text}${marketLine ? ` · ${marketLine}` : ""}`,
       ].filter(Boolean),
       primary: p,
       others,
@@ -177,14 +175,13 @@ export function recommend(i: RecommendInput): Recommendation | null {
   return {
     situation: "bulk_delivery",
     label: "정해 두고 많이 살 때",
-    headline: `배달 조건은 ${p.name}에 문의해 보세요`,
+    headline: `배달은 ${p.name}에 맡기세요`,
     reasons: [
       `가까운 식자재 납품업체예요 · ${p.distance_text}`,
-      "품목 재고·최소 주문량·목적지 배송 가능 여부는 업체 확인이 필요해요",
     ],
     primary: p,
     others: picks.slice(1),
-    benchmark: trader ? `견적이 ${amountWord} ${scale(trader.low, trader.high)}은 참고 기준이에요(서울 가락 상회 값, 업체 견적 아님). 받은 견적을 적으면 바로 판정해 드려요.` : null,
-    extra: market ? `도매시장 방문도 문의해 볼 수 있어요 · ${place({ id: market.id, name: "", kind: "", address: "", lat: market.lat, lng: market.lng, phone: null }, i.here).distance_text} · ${hoursSummary(market.opening_hours)}` : null,
+    benchmark: trader ? `견적이 ${amountWord} ${scale(trader.low, trader.high)}이면 적정해요(서울 가락 상회 값). 받은 견적을 적으면 바로 판정해 드려요.` : null,
+    extra: market ? `새벽에 도매시장에 직접 가면 상회 값으로 사요 · ${place({ id: market.id, name: "", kind: "", address: "", lat: market.lat, lng: market.lng, phone: null }, i.here).distance_text} · ${hoursSummary(market.opening_hours)}` : null,
   };
 }

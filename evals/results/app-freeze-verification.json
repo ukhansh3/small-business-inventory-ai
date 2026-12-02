@@ -1,0 +1,22 @@
+{
+  "base_main": "d672e5e3406e3ee6c94eeddecc4e1ddcd9dffd41",
+  "application_paths_checked": [
+    "apps/cheonhajangsa-mvp/core",
+    "apps/cheonhajangsa-mvp/server/ai",
+    "apps/cheonhajangsa-mvp/server/handlers",
+    "apps/cheonhajangsa-mvp/app",
+    "apps/cheonhajangsa-mvp/src",
+    "apps/cheonhajangsa-mvp/data",
+    "apps/cheonhajangsa-mvp/supabase",
+    "apps/cheonhajangsa-mvp/package.json",
+    "apps/cheonhajangsa-mvp/package-lock.json",
+    "apps/cheonhajangsa-mvp/vercel.json"
+  ],
+  "application_changes": [],
+  "application_matches_main": true,
+  "prompt_version": "v5",
+  "allowed_runtime_changes": "trace instrumentation and privacy redaction; x-request-id only, business response payload preserved",
+  "R3_product_status": "withdrawn; original experiment metrics preserved",
+  "R3_revert_commit": "d32db19",
+  "remote_actions": "none"
+}
