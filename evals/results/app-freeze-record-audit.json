@@ -1,0 +1,13 @@
+{
+  "history_rows": 12,
+  "columns": 26,
+  "utf8_bom": true,
+  "ragged_rows": 0,
+  "current_eval_rows_linked": 42,
+  "historical_masked_commit_rows": 84,
+  "correction_index_present": true,
+  "raw_logs_preserved": true,
+  "fixed_trace_commit_verified": true,
+  "actual_secret_matches": 0,
+  "application_matches_main": true
+}

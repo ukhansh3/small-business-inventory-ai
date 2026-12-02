@@ -19,9 +19,16 @@
   ],
   "R3_status": "historical experiment only; product application withdrawn; revert d32db19",
   "deterministic_checks": {
-    "tests_passed": 260,
+    "tests_passed": 261,
     "golden": "10/10 passed",
-    "typecheck": "passed"
+    "typecheck": "passed after logging metadata fix"
   },
-  "remote_actions": "none"
+  "remote_actions": "none",
+  "trace_metadata_check": {
+    "fix_commit": "36284c2",
+    "request_id": "q-f8995174",
+    "status": 200,
+    "commit_preserved": true
+  },
+  "trace_commit_corrections": "evals/results/trace-commit-corrections.json"
 }
