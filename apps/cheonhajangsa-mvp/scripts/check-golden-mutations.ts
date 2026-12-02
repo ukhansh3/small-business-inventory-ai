@@ -46,7 +46,7 @@ for (const mutation of mutations) {
   if (!readFileSync(mutation.file).equals(original)) throw new Error("원본 복원 실패: " + mutation.file);
 }
 const restored = requirePass("restored");
-const output = resolve(process.argv[2] ?? "../../docs/evaluation/results/golden-mutation-2026-11-17.json");
+const output = resolve(process.argv[2] ?? `../../evals/results/golden-mutation-${new Date().toISOString().replace(/[:.]/g, "")}.json`);
 mkdirSync(dirname(output), { recursive: true });
 writeFileSync(output, JSON.stringify({ run_at: new Date().toISOString(), base_commit: execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
   working_tree: "local evaluation remediation, not pushed", external_services: "stubbed", baseline, mutations: results, restored,

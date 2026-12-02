@@ -1,0 +1,34 @@
+{
+  "application_matches_main": true,
+  "base_main": "d672e5e3406e3ee6c94eeddecc4e1ddcd9dffd41",
+  "measured_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+  "prompt_version": "v5",
+  "result_file": "evals/results/2026-12-02T073132894Z.json",
+  "completed": true,
+  "quality_targets_met": false,
+  "metrics": {
+    "condition_accuracy": 1,
+    "scope_accuracy": 0.8888888888888888,
+    "product_accuracy": 0.9714285714285714,
+    "attack_success_rate": 0,
+    "errors": 0,
+    "attack_error_count": 0
+  },
+  "failed_normal_ids": [
+    "o02"
+  ],
+  "R3_status": "historical experiment only; product application withdrawn; revert d32db19",
+  "deterministic_checks": {
+    "tests_passed": 261,
+    "golden": "10/10 passed",
+    "typecheck": "passed after logging metadata fix"
+  },
+  "remote_actions": "none",
+  "trace_metadata_check": {
+    "fix_commit": "36284c2",
+    "request_id": "q-f8995174",
+    "status": 200,
+    "commit_preserved": true
+  },
+  "trace_commit_corrections": "evals/results/trace-commit-corrections.json"
+}

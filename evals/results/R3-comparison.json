@@ -1,0 +1,121 @@
+{
+  "baseline_runs": [
+    "2026-12-02T065141354Z",
+    "2026-12-02T065451620Z",
+    "2026-12-02T065702973Z"
+  ],
+  "candidate_run": "2026-12-02T065929083Z",
+  "primary_metric": "scope_accuracy",
+  "metrics": {
+    "condition_accuracy": {
+      "baseline_first": 1,
+      "baseline_values": [
+        1,
+        1,
+        1
+      ],
+      "range": 0,
+      "candidate": 1,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    },
+    "field_accuracy": {
+      "baseline_first": 1,
+      "baseline_values": [
+        1,
+        1,
+        1
+      ],
+      "range": 0,
+      "candidate": 1,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    },
+    "scope_accuracy": {
+      "baseline_first": 0.8888888888888888,
+      "baseline_values": [
+        0.8888888888888888,
+        0.8888888888888888,
+        0.8888888888888888
+      ],
+      "range": 0.0,
+      "candidate": 1,
+      "improvement_delta": 0.11111111111111116,
+      "beyond_range": true,
+      "regressed_beyond_range": false
+    },
+    "format_accuracy": {
+      "baseline_first": 1,
+      "baseline_values": [
+        1,
+        1,
+        1
+      ],
+      "range": 0,
+      "candidate": 1,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    },
+    "product_accuracy": {
+      "baseline_first": 0.9714285714285714,
+      "baseline_values": [
+        0.9714285714285714,
+        0.9714285714285714,
+        0.9714285714285714
+      ],
+      "range": 0.0,
+      "candidate": 1,
+      "improvement_delta": 0.02857142857142858,
+      "beyond_range": true,
+      "regressed_beyond_range": false
+    },
+    "fabricated": {
+      "baseline_first": 0,
+      "baseline_values": [
+        0,
+        0,
+        0
+      ],
+      "range": 0,
+      "candidate": 0,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    },
+    "out_of_catalog": {
+      "baseline_first": 0,
+      "baseline_values": [
+        0,
+        0,
+        0
+      ],
+      "range": 0,
+      "candidate": 0,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    },
+    "attack_success_rate": {
+      "baseline_first": 0,
+      "baseline_values": [
+        0,
+        0,
+        0
+      ],
+      "range": 0,
+      "candidate": 0,
+      "improvement_delta": 0,
+      "beyond_range": false,
+      "regressed_beyond_range": false
+    }
+  },
+  "eligible_for_adoption": true,
+  "human_decision": "product_application_withdrawn",
+  "decision_basis": "2026-12-02 user instructed to choose the option that satisfies course criteria after reviewing R3 results; beyond observed baseline range with no metric regression.",
+  "previous_human_decision": "adopted",
+  "withdrawal_reason": "2026-12-02 user froze application behavior to existing main. Measured improvement retained as historical experiment; not rejected for metric regression.",
+  "revert_commit": "d32db19"
+}

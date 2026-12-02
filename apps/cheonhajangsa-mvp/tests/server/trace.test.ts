@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Logger } from "../../server/log/logger";
 import { noopLogger } from "../../server/log/noop";
-import { maskPii, traced, traceInput, traceOutput } from "../../server/trace";
+import { maskPii, safeTraceValue, traced, traceInput, traceOutput } from "../../server/trace";
 
 // 추적 기록(강의90 최종평가): 요청마다 한 줄, 단계별 결과, 비밀·연락처 없음
 describe("추적 기록 trace.jsonl", () => {
@@ -64,5 +64,21 @@ describe("추적 기록 trace.jsonl", () => {
     expect(traceOutput(200, { type: "ask", ask: { slot: "urgency" }, condition: { item_id: "item_green_onion", qty_kg: 4 } }))
       .toEqual({ outcome: "ask", summary: { slot: "urgency", condition: { item_id: "item_green_onion", qty_kg: 4 } } });
     expect(traceOutput(200, { type: "notice", notice: { kind: "off_topic", recognized_item: null } }).outcome).toBe("off_topic");
+  });
+
+  it("중첩 사진·세션·비밀키·정확한 위치는 기록에서 제거한다", () => {
+    const raw = JSON.stringify(safeTraceValue({ image: { data: "abcd" }, authorization: "Bearer sample",
+      session_id: "sample-session", location: { lat: 37.123456, lng: 127.123456 }, text: "sk-ant-example-secret" }));
+    for (const secret of ["abcd", "sample-session", "sample", "37.123456", "127.123456", "sk-ant-example-secret"]) expect(raw).not.toContain(secret);
+  });
+
+  it("Git 해시에 전화번호처럼 보이는 숫자가 있어도 커밋 식별자를 보존한다", async () => {
+    const sha = "2ae47b29a1dbefdad1e060682328c711177a2b8d";
+    vi.stubEnv("VERCEL_GIT_COMMIT_SHA", sha);
+    await traced("assist", new Request("http://test/x", { method: "POST", body: JSON.stringify({ text: "010-1234-5678" }) }), {},
+      async () => new Response(JSON.stringify({ type: "notice", notice: { kind: "off_topic" } })));
+    const raw = readFileSync(file, "utf8");
+    expect(JSON.parse(raw).commit).toBe(sha);
+    expect(raw).not.toContain("010-1234-5678");
   });
 });

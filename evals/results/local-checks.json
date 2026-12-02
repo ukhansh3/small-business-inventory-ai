@@ -1,0 +1,28 @@
+{
+  "run_at": 1796194156590,
+  "source_commit": "4af0cd67a2339f1560c66edb26124ffdf8aba9e7",
+  "tests": {
+    "total": 260,
+    "passed": 260,
+    "failed": 0
+  },
+  "golden": "10/10 passed, independently checked by check-golden-report.ts",
+  "mutations": "2/2 detected; sources restored; see golden-mutation-local-2026-12-02.json",
+  "typecheck": "passed",
+  "lint": "passed",
+  "data_validation": "passed",
+  "web_export": "passed (EXPO_NO_TELEMETRY=1; initial telemetry write denied)",
+  "http_smoke": "4 public/API requests 200 with trace IDs; member route NOT_CONFIGURED 503 because DB credentials intentionally absent",
+  "browser_e2e": {
+    "status": "environment_blocked",
+    "chrome": "not installed in sandbox lookup path",
+    "edge": "process exited before tests, CoCreateInstance of Elevator 0x80070005",
+    "passed": 0,
+    "attempted": 3
+  },
+  "excel_visual": "verified from user-provided Excel screenshot on 2026-12-02",
+  "remote_actions": "none; push URL disabled",
+  "final_report": "local-tests-final.json",
+  "excel_previous_attempt": "not completed: COM denied; desktop control stopped by user Escape",
+  "excel_evidence": "docs/evaluation/results/excel-history-2026-12-02.png"
+}

@@ -1,0 +1,12 @@
+{
+  "bom": true,
+  "columns": 26,
+  "rows": 10,
+  "ragged_rows": 0,
+  "change_column": 12,
+  "excel_visual_verified": true,
+  "excel_note": "2026-12-02: verified user-provided Excel screenshot; Korean change text and column separation readable; final R3 scope_accuracy=1, attack_success_rate=0, golden_tests=10/10 passed. 26-column count independently checked by CSV parser.",
+  "excel_previous_attempt": "Desktop inspection interrupted by user Escape; COM access denied. CSV library/BOM validation only.",
+  "excel_evidence": "docs/evaluation/results/excel-history-2026-12-02.png",
+  "excel_verification_method": "user-provided screenshot; not desktop automation"
+}

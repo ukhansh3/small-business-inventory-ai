@@ -1,0 +1,510 @@
+{
+  "reason": "Phone-pattern redaction accidentally matched digits inside a Git SHA. Original trace lines retained unchanged; mapping is derived from recorded request IDs and actual evaluation run commit.",
+  "fix_commit": "36284c2",
+  "corrections": [
+    {
+      "request_id": "q-835974a2",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-61fa413a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-18cfd0c0",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-a4d6641e",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-4f6a146b",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-aef53563",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-c92d7943",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-73fd08d9",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-610ba27e",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-e378d40b",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-7a8202ba",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-3f55dae2",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-bfa9c6a4",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-7183d7ec",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-3f25d949",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-72b52d50",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-ab776fb1",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-32b0168a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-efd11759",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-fceef3ac",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-62db7c45",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-3bddfefe",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-8477f5e7",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-e7c72944",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-dc81f3b1",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-b01f44aa",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-5fddcaf7",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-606b5bec",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-45132200",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-5fd7fd2a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-cdc0ca22",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-8c752231",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-78c134ce",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-6c5b7650",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-dacc2e4c",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-4ad184a1",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-e8562c6a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-11fa5f99",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-5bab9eac",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-989c3997",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-742aee09",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-3035009f",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T072906253Z"
+    },
+    {
+      "request_id": "q-d5e4f747",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-2d3d0279",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-85465205",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-6677139e",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-75aae8fe",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-486a0a3f",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-2acb695a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-e915019b",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-6a4ad756",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-8fc88c8a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-409fe671",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-b862efa6",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-b78f6ed4",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-86cb77cc",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-e72e119e",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-1eed65fb",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-3d60a88c",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-65f69377",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-8a9d296e",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-41f16a4a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-237feeed",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-7fc24b0b",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-865c1fe0",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-a3861b67",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-e183bebd",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-057beb56",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-534fa19b",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-bab1f2ac",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-707964bf",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-53bb9ba5",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-105d4f3a",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-f08b0e17",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-8080b2a9",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-26b7009f",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-cb56cec7",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-24f68138",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-001fc111",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-954a9303",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-c05993b6",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-56db4855",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-c5ab37ec",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    },
+    {
+      "request_id": "q-2787d769",
+      "recorded_commit": "2ae47b29a1dbefdad1e[전화번호]c711177a2b8d",
+      "actual_commit": "2ae47b29a1dbefdad1e060682328c711177a2b8d",
+      "source_run_id": "2026-12-02T073132894Z"
+    }
+  ]
+}
