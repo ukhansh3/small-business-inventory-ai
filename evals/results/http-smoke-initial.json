@@ -1,0 +1,51 @@
+{
+  "run_at": "2026-12-02T06:55:52.427Z",
+  "environment": "local stored AI; no DB; no production requests",
+  "rows": [
+    {
+      "name": "locations",
+      "status": 200,
+      "expected_status": 200,
+      "pass": true,
+      "request_id": "q-79d63245",
+      "type": null,
+      "error_code": null
+    },
+    {
+      "name": "stores",
+      "status": 200,
+      "expected_status": 200,
+      "pass": true,
+      "request_id": "q-bf85eabb",
+      "type": null,
+      "error_code": null
+    },
+    {
+      "name": "market",
+      "status": 200,
+      "expected_status": 200,
+      "pass": true,
+      "request_id": "q-a4e107ef",
+      "type": null,
+      "error_code": null
+    },
+    {
+      "name": "assist",
+      "status": 200,
+      "expected_status": 200,
+      "pass": true,
+      "request_id": "q-8d01fdbb",
+      "type": "price_check",
+      "error_code": null
+    },
+    {
+      "name": "member_auth",
+      "status": 503,
+      "expected_status": 401,
+      "pass": false,
+      "request_id": "q-5c59fb9e",
+      "type": null,
+      "error_code": "NOT_CONFIGURED"
+    }
+  ]
+}

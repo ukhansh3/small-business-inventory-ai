@@ -1,0 +1,9 @@
+{
+  "bom": true,
+  "columns": 26,
+  "rows": 10,
+  "ragged_rows": 0,
+  "change_column": 12,
+  "excel_visual_verified": false,
+  "excel_note": "Desktop inspection interrupted by user Escape; COM access denied. CSV library/BOM validation only."
+}

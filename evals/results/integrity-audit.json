@@ -1,0 +1,16 @@
+{
+  "trace_lines": 208,
+  "new_trace_lines": 178,
+  "eval_rows_linked": 168,
+  "baseline_same_commit_and_source": true,
+  "round_change_equals_commit_title": true,
+  "old_history_rows_preserved": 6,
+  "new_history_rows": 4,
+  "columns": 26,
+  "utf8_bom": true,
+  "ragged_rows": 0,
+  "evalset_and_judge_hashes_match": true,
+  "actual_secret_matches": 0,
+  "excel_visual_verified": false,
+  "excel_note": "COM denied; user stopped desktop inspection with Escape"
+}

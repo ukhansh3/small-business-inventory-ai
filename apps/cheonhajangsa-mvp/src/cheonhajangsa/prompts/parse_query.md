@@ -1,6 +1,6 @@
 # 천하장사 요청 파싱 프롬프트
 
-- `prompt_version`은 `v6`다. v6(2026-12-02, R3 후보): 원물과 가공품을 구분한다. v5(2026-11-25, R1)는 상추 외 박스 무게 날조를 방지했다. v4는 4개 품목과 금액 없는 가격 질문을 지원했다.
+- `prompt_version`은 `v6`다. v6(2026-12-02, R3 채택): 원물과 가공품을 구분한다. v5(2026-11-25, R1)는 상추 외 박스 무게 날조를 방지했다. v4는 4개 품목과 금액 없는 가격 질문을 지원했다.
 - 서버의 [프롬프트 로더](../../../server/ai/prompt.ts)가 두 마커 사이만 모델에 전송한다.
 - 도구별 JSON Schema는 [search_vendors](../schemas/search_vendors.schema.json), [check_price](../schemas/check_price.schema.json), [give_notice](../schemas/give_notice.schema.json)다. 마커 안 예시는 런타임에 함께 전송된다.
 
