@@ -4,7 +4,7 @@
 
 아주대학교 AI 캡스톤디자인 12조 · 천하장사
 
-**[서비스 열기](https://cheonhajangsa-mvp.vercel.app/) · [현재 저장소](https://github.com/ukhansh3/small-business-inventory-ai) · [현재 평가 결과](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/evals/results/current-assessment.json) · [설치·사용 가이드](#original-guide)**
+**[서비스 열기](https://cheonhajangsa-mvp.vercel.app/) · [설치·사용 가이드](#original-guide)**
 
 ## 목차
 
