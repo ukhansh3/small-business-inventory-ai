@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-labelledby="title desc">
+<title id="title">온톨로지 핵심 관계 발췌</title><desc id="desc">점주는 탐색 사건을 수행하고, 탐색 사건은 정보원을 참고하며 업체와 거래 조건을 비교한다. 거래 조건은 공급업체가 제공한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#6c7c74"/></marker></defs>
+<rect width="1120" height="460" rx="14" fill="#f8faf9"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Segoe UI',sans-serif">
+<text x="30" y="31" font-size="18" fill="#263c31" text-anchor="start" font-weight="700">온톨로지 v0.3 핵심 관계 · 검토 초안에서 발췌</text>
+<path d="M250 210 L335 210" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="254.0" y="183" width="72" height="21" rx="5" fill="#f8faf9"/>
+<text x="290" y="198" font-size="14" fill="#4d6356" text-anchor="middle" font-weight="400">performs</text>
+<path d="M470 157 L470 129" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="434.0" y="128" width="72" height="21" rx="5" fill="#f8faf9"/>
+<text x="470" y="143" font-size="14" fill="#4d6356" text-anchor="middle" font-weight="400">consults</text>
+<path d="M605 192 L795 135" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="664.0" y="133" width="72" height="21" rx="5" fill="#f8faf9"/>
+<text x="700" y="148" font-size="14" fill="#4d6356" text-anchor="middle" font-weight="400">considers</text>
+<path d="M605 228 L795 320" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="662.0" y="255" width="72" height="21" rx="5" fill="#f8faf9"/>
+<text x="698" y="270" font-size="14" fill="#4d6356" text-anchor="middle" font-weight="400">compares</text>
+<path d="M920 297 L920 176" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<rect x="935.0" y="220" width="80" height="21" rx="5" fill="#f8faf9"/>
+<text x="975" y="235" font-size="14" fill="#4d6356" text-anchor="middle" font-weight="400">offered_by</text>
+<rect x="30" y="158" width="220" height="100" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<text x="140.0" y="194" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">BusinessOwner</text>
+<text x="140.0" y="224" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">점주 · 경험·연락처</text>
+<rect x="335" y="158" width="270" height="100" rx="12" fill="#edf6f0" stroke="#c9d9cf" stroke-width="1.5"/>
+<text x="470.0" y="194" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">SearchEpisode</text>
+<text x="470.0" y="224" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">실제 탐색·비교 사건</text>
+<rect x="335" y="47" width="270" height="80" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<text x="470.0" y="83" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">InformationSource</text>
+<text x="470.0" y="113" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">지인·검색·기존 연락처</text>
+<rect x="800" y="75" width="270" height="100" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<text x="935.0" y="111" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">Vendor</text>
+<text x="935.0" y="141" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">품목·서비스 공급업체</text>
+<rect x="800" y="298" width="270" height="100" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<text x="935.0" y="334" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">Offer</text>
+<text x="935.0" y="364" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">시점별 품목·규격·가격</text>
+<text x="935.0" y="388" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">최소 주문·배송 조건</text>
+<text x="30" y="435" font-size="16" fill="#607268" text-anchor="start" font-weight="400">업체와 거래 조건을 분리해, 무엇을 어떤 기준으로 비교하는지 표현합니다.</text>
+</g></svg>
