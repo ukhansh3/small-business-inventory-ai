@@ -32,7 +32,7 @@
 | <img src="docs/assets/readme/map-live.jpg" width="240" alt="공개 배포 앱의 지도와 업체 목록 진입 화면"> | <img src="docs/assets/readme/ai-home-live.jpg" width="240" alt="지원 품목과 질문 예시가 있는 AI 도우미 첫 화면"> | <img src="docs/assets/readme/community-entry-live.jpg" width="240" alt="비로그인 상태의 사장님 커뮤니티 진입 안내"> |
 | 위치와 업체를 살펴봅니다. | 필요한 품목이나 견적을 말합니다. | 로그인 후 구매처 질문·가격 제보·거래 경험을 나눕니다. |
 
-*배포 화면 · 2026-12-05 캡처. 커뮤니티는 로그인 전 화면입니다.*
+
 
 AI 지원 품목은 **상추·양파·대파·감자**입니다. 재고와 배송 가능 여부는 업체에 확인해야 합니다. 가격 진단에는 시장 참고 시세를 사용합니다.
 
