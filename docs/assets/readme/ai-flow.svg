@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460" role="img" aria-labelledby="title desc">
+<title id="title">AI 입력 해석과 서버 처리 구조</title><desc id="desc">품목 후보 사전 조회, 모델 도구 선택, 서버 인자 검증, 조회·계산, 출력과 요청 추적을 분리한다.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#6c7c74"/></marker></defs>
+<rect width="1120" height="460" rx="14" fill="#f8faf9"/>
+<g font-family="'Malgun Gothic','Apple SD Gothic Neo','Segoe UI',sans-serif">
+<text x="30" y="31" font-size="18" fill="#263c31" text-anchor="start" font-weight="700">문장 해석은 AI · 조회와 계산은 서버 규칙</text>
+<rect x="30" y="65" width="320" height="120" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="55" cy="91" r="13" fill="#347755"/>
+<text x="55" y="96" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">1</text>
+<text x="190.0" y="101" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">사장님 입력</text>
+<text x="190.0" y="131" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">상추 2키로 만원 부르던데</text>
+<text x="190.0" y="155" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">자연어 문장 입력</text>
+<rect x="400" y="65" width="320" height="120" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="425" cy="91" r="13" fill="#347755"/>
+<text x="425" y="96" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="560.0" y="101" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">품목 후보 조회</text>
+<text x="560.0" y="131" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">이름·별칭 일치로 최대 5개</text>
+<text x="560.0" y="155" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">벡터 DB·임베딩 미사용</text>
+<rect x="770" y="65" width="320" height="120" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="795" cy="91" r="13" fill="#347755"/>
+<text x="795" y="96" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">3</text>
+<text x="930.0" y="101" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">AI 도구 선택</text>
+<text x="930.0" y="131" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">검색 / 가격 확인 / 안내</text>
+<text x="930.0" y="155" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">구조화한 인자 반환</text>
+<rect x="770" y="260" width="320" height="120" rx="12" fill="#edf6f0" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="795" cy="286" r="13" fill="#347755"/>
+<text x="795" y="291" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">4</text>
+<text x="930.0" y="296" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">서버 검증</text>
+<text x="930.0" y="326" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">도구 스키마·Zod 검사</text>
+<text x="930.0" y="350" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">활성 품목·입력 조건 확인</text>
+<rect x="400" y="260" width="320" height="120" rx="12" fill="#edf6f0" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="425" cy="286" r="13" fill="#347755"/>
+<text x="425" y="291" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">5</text>
+<text x="560.0" y="296" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">조회·계산</text>
+<text x="560.0" y="326" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">수량·금액 환산과 조건 검색</text>
+<text x="560.0" y="350" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">예: kg당 5,000원 계산</text>
+<rect x="30" y="260" width="320" height="120" rx="12" fill="#fff" stroke="#c9d9cf" stroke-width="1.5"/>
+<circle cx="55" cy="286" r="13" fill="#347755"/>
+<text x="55" y="291" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<text x="190.0" y="296" font-size="20" fill="#263c31" text-anchor="middle" font-weight="700">결과와 추적</text>
+<text x="190.0" y="326" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">앱 응답 + 요청 ID</text>
+<text x="190.0" y="350" font-size="15" fill="#596c60" text-anchor="middle" font-weight="400">버전·처리 단계·오류 기록</text>
+<path d="M350 125 L394 125" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M720 125 L764 125" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M930 185 L930 254" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M770 320 L726 320" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<path d="M400 320 L356 320" stroke="#6c7c74" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+<text x="30" y="424" font-size="14" fill="#607268" text-anchor="start" font-weight="400">근거: server/ai/retrieval.ts → server/ai/protocol.ts → server/handlers/assist.ts → server/trace.ts</text>
+</g></svg>
