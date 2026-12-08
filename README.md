@@ -230,11 +230,11 @@ AI 코딩 에이전트에 작업을 맡길 때는 명세·수용 기준·변경 
 
 ### 사업화 가설
 
-기본 탐색은 점주에게 무료로 제공하고, 공급업체에는 지역·품목별 유료 홍보나 문의 관리 기능을 제공하는 방안을 검토할 수 있습니다. 먼저 **앱을 통한 문의가 실제 거래로 이어지는지와 공급업체의 지불 의사**를 확인해야 합니다. 유료 기능과 수익성 검증은 후속 과제입니다.
+점주는 무료로 쓰고, 수원 식당에 식자재를 배송하는 유통사가 월 3만~10만 원을 내고 앱에서 새 식당의 문의를 받는 구조를 가설로 세웠습니다. 금액은 유통사들이 이미 내고 있는 주문 관리 도구 이용료(월 2.5만~11만 원)에 맞췄습니다. 돈을 내도 추천 순위는 바뀌지 않습니다. 아직 돈을 낸 유통사는 없으므로 먼저 **앱 문의가 실제 거래로 이어지는지와 유통사의 지불 의사**를 확인해야 합니다.
 
-다음 단계는 한 지역의 실제 가격·최소 주문·배송 조건을 확보하고, 점주의 거래처 탐색 시간과 문의 전환을 측정하는 것입니다.
+다음 단계에서는 한 지역의 실제 가격·최소 주문·배송 조건을 확보해 점주의 거래처 탐색 시간과 문의 전환을 측정하려 합니다.
 
-**관련 자료:** [현재 문제와 반증 기준](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/PROBLEM.md) · [데이터 검증 기록](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/spikes/2026-11-04_data-comparability.md) · [현재 평가·미검증 범위](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/evaluation/local-final-2026-12-02.md)
+**관련 자료:** [수익 모델](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/product/business-model.md) · [현재 문제와 반증 기준](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/PROBLEM.md) · [데이터 검증 기록](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/spikes/2026-11-04_data-comparability.md) · [현재 평가·미검증 범위](https://github.com/ukhansh3/small-business-inventory-ai/blob/main/docs/evaluation/local-final-2026-12-02.md)
 
 ---
 
